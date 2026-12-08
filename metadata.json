@@ -1,0 +1,6 @@
+{
+  "name": "FoundryDeck — Unraid AI Workforce",
+  "description": "Real-time multi-agent AI design workforce orchestrator and Docker fleet console for Unraid servers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
